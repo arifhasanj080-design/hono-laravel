@@ -40,7 +40,6 @@ Hono Shop is a modern e-commerce web application developed using Laravel. It pro
 
 ## Future Improvements
 
-- Payment Gateway Integration
 - Courier API Integration
 - Product Reviews
 - Email Notifications
