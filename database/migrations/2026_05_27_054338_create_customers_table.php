@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('mobile');
             $table->string('password');
             $table->text('address')->nullable();
-            $table->text('date_of_birth')->nullable();
+            $table->date('date_of_birth')->nullable();
             $table->string('customer_type')->default('General');
             $table->tinyInteger('status')->default(1);
             $table->timestamps();
