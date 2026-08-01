@@ -39,6 +39,7 @@ Route::get('/product-register',[AuthController::class,'register'])->name('websit
 Route::post('/product-new-register',[AuthController::class,'newRegister'])->name('website.auth.new.register');
 
 Route::get('/customer-dashboard',[CustomerDashboard::class,'index'])->name('customer.dashboard')->middleware('customer');
+Route::get('/customer-profile',[CustomerDashboard::class,'profile'])->name('customer.profile')->middleware('customer');
 Route::get('/customer-logout',[CustomerDashboard::class,'logout'])->name('customer.logout')->middleware('customer');
 
 

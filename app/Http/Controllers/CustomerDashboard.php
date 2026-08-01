@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Order;
 use Illuminate\Http\Request;
 use Session;
 
@@ -9,7 +10,11 @@ class CustomerDashboard extends Controller
 {
     public function index()
     {
-        return view('customer.index');
+//        $orders = Order::where('customer_id',Session::get('customer_id'))->get();
+        $orders = Order::with('orderDetails.product')
+            ->where('customer_id', Session::get('customer_id'))
+            ->get();
+        return view('customer.index',compact('orders'));
     }
     public function profile()
     {

@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('password');
             $table->text('address')->nullable();
             $table->text('date_of_birth')->nullable();
-            $table->text('customer_type')->default('General');
+            $table->string('customer_type')->default('General');
             $table->tinyInteger('status')->default(1);
             $table->timestamps();
         });
